@@ -202,7 +202,7 @@
         
         <div class="param-card">
             <div class="slider-container">
-                <label>🔲 正方体边长 <span id="n-value">n = 5</span></label>
+                <label>🔲 正方体棱长 <span id="n-value">n = 5</span></label>
                 <input type="range" id="n-slider" min="2" max="12" value="5" step="1">
                 <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: #6b7280;">
                     <span>2</span><span>12 (可达10+)</span>
@@ -322,7 +322,7 @@
     scene.add(cubesGroup);
     
     let cubeItems = [];            // 每个元素: { group, originalPos, type, mesh, line }
-    let currentN = 5;              // 默认边长
+    let currentN = 5;              // 默认棱长
     
     // 展开状态 (多选)
     const activeTypes = {
@@ -407,7 +407,7 @@
         
         const center = new THREE.Vector3((n-1)/2, (n-1)/2, (n-1)/2);
         
-        // 为了性能，小立方体边长设为1，几何体复用
+        // 为了性能，小立方体棱长设为1，几何体复用
         const boxGeo = new THREE.BoxGeometry(0.98, 0.98, 0.98); // 微小间隙让棱线更明显
         
         for (let i = 0; i < n; i++) {
